@@ -1,0 +1,1 @@
+{"uuid":"5700527c-0eef-43a6-a0f1-98c0c6c33e99","name":"com.testng.base.BaseTest.setUp","children":["4ccce68a-d984-4406-99e4-8f44e59811ec"],"description":"","befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1769195920798,"stop":1769195921472}],"afters":[],"start":1769195920798,"stop":1769195921473}

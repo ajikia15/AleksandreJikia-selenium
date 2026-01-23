@@ -1,0 +1,5 @@
+com\testng\base\BaseTest.class
+com\testng\pages\AlertsPage.class
+com\testng\pages\PracticeFormPage.class
+com\testng\tests\AlertTests.class
+com\testng\tests\FormTests.class
